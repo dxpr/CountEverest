@@ -27,7 +27,7 @@
     "@babel/plugin-proposal-class-properties": "^7",
     "@babel/plugin-proposal-object-rest-spread": "^7",
     "@babel/plugin-proposal-private-methods": "^7",
-    "@babel/plugin-transform-object-rest-spread": "^7",
+    "@babel/plugin-transform-object-rest-spread": "^8",
     "@babel/plugin-transform-private-methods": "^7",
     "@babel/preset-env": "^7",
     "autoprefixer": "^10",
